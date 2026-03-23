@@ -20,7 +20,7 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}       # Contoh: ftp.namadomain.com
           username: ${{ secrets.FTP_USERNAME }}   # Username FTP dari cPanel/Hostdata
           password: ${{ secrets.FTP_PASSWORD }}   # Password FTP dari cPanel/Hostdata
-          server-dir: /public_html/               # Folder tujuan di hosting (sesuaikan)
+          server-dir: /                           # FTP root sudah di dalam public_html
           exclude: |
             **/.git*
             **/.git*/**
