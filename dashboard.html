@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaky | Visual Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ZAKY<span>.</span></a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="developer.html">The Developer</a></li>
+                <li><a href="projects.html">Showcase</a></li>
+                <li><a href="entrepreneur.html">Entrepreneur</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="dashboard" class="section bg-slate-900">
+        <div class="container">
+            <h2 class="section-title">Visual <span>Dashboard</span></h2>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-folder-open"></i></div>
+                    <div class="stat-value">15+</div>
+                    <div class="stat-label">Total Projects</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-stopwatch"></i></div>
+                    <div class="stat-value">1+</div>
+                    <div class="stat-label">Years of Code</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-microchip"></i></div>
+                    <div class="stat-value">5+</div>
+                    <div class="stat-label">Tech Stack Count</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-mug-hot"></i></div>
+                    <div class="stat-value">10+</div>
+                    <div class="stat-label">Coffee Consumed</div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="glass-card chart-card">
+                    <h3>Skill Distribution</h3>
+                    <div class="bar-chart">
+                        <div class="bar-row">
+                            <span class="bar-label">Web</span>
+                            <div class="bar-track">
+                                <div class="bar-fill web-fill" style="width: 40%;"></div>
+                            </div>
+                            <span class="bar-pct">40%</span>
+                        </div>
+                        <div class="bar-row">
+                            <span class="bar-label">Mobile</span>
+                            <div class="bar-track">
+                                <div class="bar-fill mobile-fill" style="width: 30%;"></div>
+                            </div>
+                            <span class="bar-pct">30%</span>
+                        </div>
+                        <div class="bar-row">
+                            <span class="bar-label">Robotics</span>
+                            <div class="bar-track">
+                                <div class="bar-fill robo-fill" style="width: 30%;"></div>
+                            </div>
+                            <span class="bar-pct">30%</span>
+                        </div>
+                    </div>
+                    <p class="chart-desc" style="margin-top: 1rem; color: #94a3b8; font-size: 0.9rem;">Dominasi di sisi
+                        Fullstack Web & Mobile Development dengan eksplorasi mendalam di Hardware/IoT.</p>
+                </div>
+
+                <div class="glass-card timeline-card">
+                    <h3>Academic Timeline</h3>
+                    <div class="academic-timeline">
+                        <div class="a-timeline-item">
+                            <div class="a-dot"></div>
+                            <div class="a-content">
+                                <span class="a-year">2026</span>
+                                <h4>Advanced Development & Portfolio Building</h4>
+                                <p>Mengembangkan solusi kompleks dan memperkuat fondasi project web, mobile, serta
+                                    inovasi robotika.</p>
+                            </div>
+                        </div>
+                        <div class="a-timeline-item">
+                            <div class="a-dot"></div>
+                            <div class="a-content">
+                                <span class="a-year">2025</span>
+                                <h4>Politeknik IDN Bogor</h4>
+                                <p>Memulai perjalanan akademik di program studi Teknologi Rekayasa Perangkat Lunak.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Zaky - Built with Passion & Logic</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

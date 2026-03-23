@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaky | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ZAKY<span>.</span></a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="developer.html">The Developer</a></li>
+                <li><a href="projects.html">Showcase</a></li>
+                <li><a href="entrepreneur.html">Entrepreneur</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Let's <span>Connect</span></h2>
+            <div class="contact-wrapper">
+
+                <div class="glass-card contact-form-card">
+                    <form action="https://formsubmit.co/c542e281dc4d1f3bd36315c965d13f01" method="POST" class="contact-form">
+                        <!-- Mencegah spam (Honeypot) -->
+                        <input type="text" name="_honey" style="display:none">
+                        <!-- Nonaktifkan Captcha otomatis -->
+                        <input type="hidden" name="_captcha" value="false">
+
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Alamat Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Tuliskan pesan Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Kirim Pesan <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <div class="social-links-card">
+                    <h3>Reach Me Out!</h3>
+                    <p>Terbuka untuk diskusi proyek teknologi, kolaborasi robotika, atau sekadar berbincang tentang
+                        entrepreneurship dan kode.</p>
+                    <div class="social-icons">
+                        <a href="https://github.com/KingJeky" class="social-icon" title="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://wa.me/qr/47ET3M5S6GL7C1" class="social-icon" title="LinkedIn"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/jeky.zhrn?igsh=MWgyYWwxcXVveXZsMQ==" class="social-icon"
+                            title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Zaky - Built with Passion & Logic</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
